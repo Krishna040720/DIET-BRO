@@ -1,0 +1,17 @@
+{
+  "name": "Diet bro — Daily Food & Macro Companion",
+  "short_name": "Diet bro",
+  "description": "Personal calorie, protein, carb, and micronutrient tracker for gym lovers and everyday nutrition.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#C85A32",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
